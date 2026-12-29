@@ -1,0 +1,31 @@
+RipVision — Proprietary Software Licence
+
+Copyright (c) 2026 Unknownblade. All rights reserved.
+
+1. Free to use. Anyone may download RipVision from the author or from a source
+   the author has approved, and may install and use an unmodified copy free of
+   charge, for any number of livestreams, including commercial ones.
+
+2. Not allowed without prior written permission from the author:
+   a) modifying, translating or creating works based on the software;
+   b) redistributing, re-uploading or publishing it (share the official link
+      instead);
+   c) selling, renting or sublicensing it, or charging for access to it;
+   d) reverse engineering, decompiling or disassembling it, except where the law
+      gives you that right and it cannot be excluded by a licence;
+   e) removing or changing the name, logo, credits or copyright notices.
+
+3. Ownership. The software is licensed, not sold. All rights that are not
+   expressly granted here stay with the author.
+
+4. Third-party parts. Open-source components used by RipVision remain under
+   their own licences, which this licence does not restrict. Card names, card
+   images, game names and platform names belong to their owners.
+
+5. No warranty. The software is provided "as is", without warranty of any kind.
+   Card prices are estimates from third-party sources and may be wrong. To the
+   extent the law allows, the author is not liable for any loss or damage
+   arising from the use of the software.
+
+6. Ending. This permission ends automatically if you break these terms. You must
+   then stop using the software and delete your copies.
