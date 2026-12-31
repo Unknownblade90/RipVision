@@ -1,24 +1,28 @@
 ![RipVision](brand/ripvision-pasica.png)
 
-# RipVision 1.3
+# RipVision 1.4
 
 ### Show a card. Your stream shows the hit. 🎴
 
 **RipVision** turns a card-opening stream into a show: hold a card up to your camera and its name, rarity and price appear on screen in a moment, with effects for the big pulls, team battles, pull games and a prize wheel your viewers can verify.
 
-## [⬇️ Download RipVision 1.3 for Windows](https://github.com/Unknownblade90/RipVision/releases/latest/download/RipVision-1.3-windows.zip)
+## [⬇️ Download RipVision 1.4 for Windows](https://github.com/Unknownblade90/RipVision/releases/latest/download/RipVision-1.4-windows.zip)
 
 Free · no account · no Python needed · unzip and run `RipVision.exe`
-
-[VirusTotal report: 0 of 65 vendors flagged the file (29 December 2026)](https://www.virustotal.com/gui/file/8f9b1dd2265c91cd294279928ab8d4f0b2e2dcd5a7cc21a89d54be3b33635d68)
 
 🌐 **Website:** [ripvision.net](https://ripvision.net) — video, features, cameras and safety report
 
 **Created and designed by Unknownblade**
 
+## New in 1.4
+
+- **Two new card games:** Cyberpunk TCG (Retail and Beta) and Dragon Ball Super Fusion World (27 main sets and starter decks)
+- **Prices from Europe or the USA:** choose Cardmarket or TCGplayer for each game, and which price you show
+- **English names** for Japanese and Chinese Pokémon sets and cards, with the original name beside them
+
 ## Highlights
 
-- Pokémon, ONE PIECE (English and Japanese) and Riftbound (English and Chinese) cards, switch between the games with one click
+- five card games: Pokémon, ONE PIECE, Riftbound, Cyberpunk TCG and Dragon Ball Super Fusion World; switch between them with one click
 - the cards fill the whole picture, your face sits in a corner
 - phone or webcam; phone picture in Full HD, 2K or 4K
 - YouTube, Kick and Facebook, also several at once
@@ -32,7 +36,7 @@ Free · no account · no Python needed · unzip and run `RipVision.exe`
 
 ## Download and start
 
-1. Download `RipVision-1.3-windows.zip` with the link above or from **Releases**.
+1. Download `RipVision-1.4-windows.zip` with the link above or from **Releases**.
 2. Unzip the whole folder to a place of your choice. Do not run the program from inside the ZIP.
 3. Double-click **RipVision.exe**. The app opens in your browser at `http://127.0.0.1:8420`. You do not need to install Python.
 
@@ -49,7 +53,7 @@ Close the app with **Close the app** at the top right. It does not close during 
 
 ## Language
 
-Choose ENG, SLO or HR at the top right. The change is immediate and covers the whole app, including the texts on the stream, the draw proof and the way prices are written. Names of cards, sets and rarities stay in the language of the cards. Names of people and prizes stay as you type them.
+Choose ENG, SLO or HR at the top right. The change is immediate and covers the whole app, including the texts on the stream, the draw proof and the way prices are written. Names of cards, sets and rarities stay in the language of the cards; Japanese and Chinese Pokémon names also get the English name where it is known. Names of people and prizes stay as you type them.
 
 ## First setup
 
@@ -67,18 +71,23 @@ The setup guide takes you through seven steps. You can open it again from **Sett
 
 ## Cards and prices
 
-Choose the game at the top: **Pokémon**, **ONE PIECE** or **RIFTBOUND**. Each game has its own sets, downloads, prices and sets on the camera. The camera recognizes only cards of the chosen game. During a stream you can switch games faster on the **Live** page.
+Choose the game at the top: **Pokémon**, **ONE PIECE**, **RIFTBOUND**, **CYBERPUNK** or **DRAGON BALL**. Each game has its own sets, downloads, prices and sets on the camera. The camera recognizes only cards of the chosen game. During a stream you can switch games faster on the **Live** page.
 
-For ONE PIECE choose English or Japanese cards under **Card language**; for Riftbound English or Simplified Chinese. Pick the language printed on your cards. Chinese sets have no promo or tournament prize cards, because these often share the picture of the normal card.
+For ONE PIECE choose English or Japanese cards under **Card language**; for Riftbound English or Simplified Chinese; for Cyberpunk TCG Retail or Beta. Dragon Ball Super Fusion World cards are English. Pick the version printed on your cards. Chinese Riftbound sets have no promo or tournament prize cards, because these often share the picture of the normal card.
 
 ### Prices and exchange rate
 
-| Cards | Price source |
+In **Cards & prices**, under **Prices on the stream**, choose where the price of each game comes from. The change shows at once.
+
+| Source | Prices you can show |
 | --- | --- |
-| Pokémon | TCGplayer converted to euros; if there is none, Cardmarket |
-| ONE PIECE and Riftbound English | TCGplayer converted to euros |
-| ONE PIECE Japanese | Cardmarket, non-English edition; versions with an unreliable price have none |
-| Riftbound Chinese | CardTrader, lowest offer for a Chinese card; cards without an offer have no price |
+| **Cardmarket** (Europe, euros) | lowest offer, average of 1, 7 or 30 days, trend |
+| **TCGplayer** (USA, converted to euros) | market, low, mid, high |
+
+- Pokémon, ONE PIECE and Riftbound start with TCGplayer; Cyberpunk TCG and Dragon Ball start with Cardmarket.
+- For ONE PIECE, Riftbound and Dragon Ball, a card gets a Cardmarket price only if it can be matched for certain. The others show the TCGplayer price, and the **Live** page says so.
+- Cardmarket's price list does not separate languages or conditions: the lowest offer is the cheapest copy in any language and condition. Check expensive cards before you name a price.
+- ONE PIECE Japanese uses Cardmarket (non-English edition) and Riftbound Chinese uses CardTrader (lowest offer for a Chinese card). Cards without a reliable price have none.
 
 With **Fresh prices every day** turned on in **Settings**, the prices of the sets on the camera update once a day. You can update them at any time with **Fresh prices** in **Cards & prices**.
 
@@ -291,7 +300,9 @@ Close RipVision and copy `cardstream.db` from your data folder (its location is 
 ## Sources
 
 - **Cards and pictures:** TCGdex; missing English pictures from pokemon-tcg-data
-- **ONE PIECE and Riftbound:** cards and prices from TCGCSV, pictures from TCGplayer
+- **ONE PIECE, Riftbound, Cyberpunk TCG and Dragon Ball:** cards and prices from TCGCSV, pictures from TCGplayer
+- **European prices:** Cardmarket's public price list
+- **English names of Japanese and Chinese Pokémon:** TCGCSV and TCGdex
 - **ONE PIECE Japanese:** list and pictures from onepiece-cardgame.com, prices from Cardmarket
 - **Riftbound Chinese:** list and CardTrader prices through [OpenRift](https://openrift.app), pictures from the gallery on playriftbound.com
 - **Exchange rate:** European Central Bank
