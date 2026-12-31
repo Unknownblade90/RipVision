@@ -10,6 +10,8 @@
 
 Free · no account · no Python needed · unzip and run `RipVision.exe`
 
+[VirusTotal report: 0 of 64 vendors flagged the file (31 December 2026)](https://www.virustotal.com/gui/file/0ac97542456dc4427ab37217a82e7ef7dfb5f84f11e6f3970cbfbb1bd9d3aa34)
+
 🌐 **Website:** [ripvision.net](https://ripvision.net) — video, features, cameras and safety report
 
 **Created and designed by Unknownblade**
